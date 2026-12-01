@@ -1,0 +1,88 @@
+/* Estilos de los componentes */
+
+@import './styles/Navbar.css';
+@import './styles/Hero.css';
+@import './styles/About.css';
+@import './styles/Skills.css';
+@import './styles/Projects.css';
+@import './styles/Contact.css';
+@import './styles/SocialLinks.css';
+
+/* Contenedor general */
+
+.container {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+}
+
+/* Botones compartidos */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 23px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--surface);
+}
+
+/* Secciones */
+
+.section {
+  padding-block: 85px;
+  border-top: 1px solid var(--border);
+}
+
+.section-label {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(28px, 4vw, 38px);
+  margin-bottom: 32px;
+}
+
+/* Footer */
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .section {
+    padding-block: 55px;
+  }
+}

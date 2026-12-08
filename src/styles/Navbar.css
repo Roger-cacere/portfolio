@@ -124,3 +124,33 @@
     padding-inline: 8px;
   }
 }
+
+@media (min-width: 851px) {
+  .navbar {
+    top: 14px;
+    width: min(calc(100% - 48px), 1200px);
+    margin: 14px auto 0;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+  }
+
+  .nav-content {
+    min-height: 64px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links a {
+    padding: 8px 12px;
+    border-radius: 8px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a:focus-visible {
+    background: var(--tag-background);
+    color: var(--primary);
+  }
+}

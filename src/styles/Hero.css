@@ -9,17 +9,28 @@
   isolation: isolate;
 }
 
-.hero::before {
+.hero::before,
+.hero::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: radial-gradient(
-    ellipse at 75% 45%,
-    rgba(37, 99, 235, 0.12),
-    transparent 60%
-  );
-  z-index: -1;
   pointer-events: none;
+}
+
+.hero::before {
+  z-index: -2;
+  background:
+    radial-gradient(ellipse at 82% 38%, rgba(99, 102, 241, 0.28), transparent 48%),
+    radial-gradient(ellipse at 64% 72%, rgba(14, 165, 233, 0.17), transparent 52%);
+}
+
+.hero::after {
+  z-index: -1;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.16) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse at 78% 50%, black 5%, transparent 72%);
 }
 
 .hero-content {
@@ -237,5 +248,25 @@
   .code-window,
   .status-dot {
     animation: none;
+  }
+}
+
+[data-theme='light'] .hero::before {
+  background:
+    radial-gradient(ellipse at 82% 38%, rgba(79, 70, 229, 0.17), transparent 48%),
+    radial-gradient(ellipse at 64% 72%, rgba(14, 165, 233, 0.12), transparent 52%);
+}
+
+[data-theme='light'] .hero::after {
+  opacity: 0.65;
+}
+
+@media (max-width: 850px) {
+  .hero::before {
+    background-position: center;
+  }
+
+  .hero::after {
+    mask-image: radial-gradient(ellipse at 70% 70%, black 5%, transparent 72%);
   }
 }

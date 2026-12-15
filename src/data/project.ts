@@ -76,4 +76,31 @@ export const projects: Project[] = [
     github: "https://github.com/Roger-cacere/turnos-barberia",
     demo: "https://turnos-barberia-theta.vercel.app/",
   },
+    {
+    id: 3,
+    title: {
+      es: "BIGGONE",
+      en: "BIGGONE",
+    },
+    description: {
+      es: "Tienda full stack de ropa urbana con 40 prendas, filtros por talle y color, galería de frente y dorso y carrito persistente. Incluye un panel de administración de pedidos y stock, reseñas de compra verificada e integración de pagos de prueba con Mercado Pago.",
+      en: "Full-stack streetwear store with 40 products, size and color filters, front and back product galleries, and a persistent cart. It includes an admin panel for orders and inventory, verified purchase reviews, and Mercado Pago test payment integration.",
+    },
+    technologies: [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "CSS",
+      "MongoDB",
+      "Mongoose",
+      "Mercado Pago",
+    ],
+    category: {
+      es: "Desarrollo Full Stack",
+      en: "Full Stack Development",
+    },
+    image: "/projects/biggone/portada.png",
+    github: "https://github.com/Roger-cacere/biggone",
+    demo: "https://biggone.vercel.app/",
+  },
 ];

@@ -14,8 +14,10 @@ import {
   SiTypescript,
   SiVercel,
   SiVite,
+  SiMongodb,
+  SiNextdotjs,
 } from 'react-icons/si'
-import { BrainCircuit, Code2, Database, Server } from 'lucide-react'
+import { BrainCircuit, Code2, CreditCard, Database, Server } from 'lucide-react'
 import useLanguage from '../hooks/useLanguage'
 
 function Skills() {
@@ -27,6 +29,7 @@ function Skills() {
       title: 'Frontend',
       skills: [
         { name: 'React', icon: SiReact, color: '#61DAFB' },
+        { name: 'Next.js', icon: SiNextdotjs, color: 'currentColor' },
         { name: 'TypeScript', icon: SiTypescript, color: '#3178C6' },
         { name: 'JavaScript', icon: SiJavascript, color: '#D4A800' },
         { name: 'HTML', icon: SiHtml5, color: '#E34F26' },
@@ -40,6 +43,8 @@ function Skills() {
         { name: 'FastAPI', icon: SiFastapi, color: '#009688' },
         { name: 'PostgreSQL', icon: SiPostgresql, color: '#4C86BA' },
         { name: 'SQLAlchemy', icon: Database, color: '#EF5350' },
+        { name: 'MongoDB', icon: SiMongodb, color: '#13AA52' },
+        { name: 'Mongoose', icon: Database, color: '#E05C5C' },
       ],
     },
     {
@@ -50,6 +55,7 @@ function Skills() {
         { name: 'Vite', icon: SiVite, color: '#8B5CF6' },
         { name: 'Vercel', icon: SiVercel, color: 'currentColor' },
         { name: 'Render', icon: Server, color: 'var(--primary)' },
+        { name: 'Mercado Pago', icon: CreditCard, color: '#009EE3' },
       ],
     },
     {
